@@ -1,5 +1,5 @@
-'use client';
-import React, { useEffect, useState } from 'react';
+"use client";
+import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { PlusCircle } from "lucide-react";
 
@@ -36,7 +36,7 @@ const AddRecipe = () => {
       id: Date.now(),
       title,
       description,
-      image,  
+      image,
       ingredients: ingredients.split(","),
       steps: steps.split("\n"),
     };
